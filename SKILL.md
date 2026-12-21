@@ -1,7 +1,7 @@
 ---
 name: mikedesign
 description: Use for any design decision on any interface. Covers websites, landing pages, marketing sites, product UI, app screens, dashboards, components, forms, onboarding and empty states, and transactional and lifecycle email, on web, native iOS or Android, and email clients. Handles building a design system from nothing, creating a new surface, refining or critiquing existing work, producing software mockups, interface illustrations and data-flow diagrams, and generating App Store and Play Store listing screenshots and app preview videos. Product UI is designed behaviour first (an unstyled working prototype approved before styling) and held to measured targets for tap response, undo, layout stability, page weight and WCAG 2.2 AA. Also use when a design feels generic, templated or AI-generated. Screens with words are designed in one joint interview with mikecopy, run by grilling, and judged against the best current work from well-resourced teams. Not for backend work.
-version: 2.3.0
+version: 2.3.1
 user-invocable: true
 argument-hint: "[system|new|refine|critique|illustrate|screenshots] [target]"
 license: MIT
@@ -55,15 +55,15 @@ to follow.
 
 **If the user named a command, run it. Skip this step entirely.**
 
-If this skill loaded without an explicit command, the user has not confirmed they want it. Ask once, using
-your tool's structured question feature (`AskUserQuestion` in Claude Code, `request_user_input` in Codex; plain numbered options in chat if neither exists), offering the two or three commands that actually fit their request, with
-a short reason each, plus the option to skip mikedesign for this task. Do not start work, do not
-read the project, do not ask a second routing question. One question, then act on the answer.
+Otherwise pick the command that fits the request. Ask only when two commands would produce
+materially different work: ask once, using your tool's structured question feature
+(`AskUserQuestion` in Claude Code, `request_user_input` in Codex; plain numbered options in chat
+if neither exists), with a short reason for each. Never ask whether to use this skill.
 
 **Opposite:** a mechanical change gets made, not routed. **Where each wins:** when the user already
 specified the value, such as "make that button 8px wider" or "change this hex to #0c1425", that is
 a routine edit, not a design decision. Make it and move on. Anything that leaves a choice open gets
-the routing question.
+routed as above.
 
 ## The five principles
 
