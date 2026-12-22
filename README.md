@@ -47,7 +47,7 @@ Start in the project you want to design, and run:
 
 It will find how many interfaces the project has, read whatever design decisions are already
 visible in the code, interview you, **agree the scope of the system with you**, then show you
-three real rendered directions to choose from before writing anything.
+three real rendered directions to choose from and mix before writing anything.
 
 That scope step matters more than it sounds. Design systems default to growing until they cover
 every component anyone might ever need, and here that cost is charged twice: once to build, and
@@ -74,14 +74,14 @@ critique files are regenerable and belong in `.gitignore`.
 Every principle in the skill is a pair: it names its opposite and says where each one wins, so
 the skill tells you when to break its own advice. A short list of hard rules has no opposite and
 is marked "Always wins": WCAG 2.2 AA, the measured budgets and hard rules in `data/rules.json`,
-the behaviour gate, asking (never assuming) which tool the person already uses, and never faking
+the behaviour gate, never assuming which tool the person already uses, and never faking
 an asset or an approval. Many pairs link to the matching page in
 [Interface Lineage](https://interfacelineage.com/principles), cited by link only.
 
-**Ruthless inquiry.** `scripts/brief.mjs` writes an `ASSUMED:` stub for every unanswered field
-and exits non-zero until each has a reason. It is not possible to reach a clean brief while
-holding an unrecorded guess. You can still tell it to just go, and it will, but the guesses
-arrive at the top of the report instead of hiding in the design.
+**Ask about the big calls, decide the rest.** It interviews you for a new direction, money or an
+ambiguous request, and decides visual details itself. `scripts/brief.mjs` writes an `ASSUMED:`
+stub for every unanswered field and exits non-zero until each has a reason, so a clean brief
+never holds an unrecorded guess.
 
 **Minimal text.** Word ceilings per element, varying by surface type, so a marketing budget never
 gets applied to a privacy policy. When copy exceeds its ceiling the prescribed fix is a diagram,
@@ -104,9 +104,10 @@ behaviour principles in `core/behaviour.md`, each paired with the principle it f
 each one wins, and each linked to its page on [Interface Lineage](https://interfacelineage.com/),
 the library of interface mechanisms they are drawn from.
 
-**Show the work.** Every command that produces something a person could look at ends by handing
-them a link they can open, then stops and asks. Verification is evidence for the model; showing
-is evidence for the user, and a clean lint has never meant the design was any good.
+**Show the work.** Before you see anything visible, a second, fresh reviewer checks fonts and
+hierarchy, spacing, buttons, usability, visual bugs and how generic it looks (`core/review.md`).
+Then you get a link to open. It stops for you on a new direction, not on work inside one you
+already approved.
 
 ## One interview for the layout and its words
 
@@ -121,8 +122,9 @@ the linter flags a subhead that restates its headline. See `core/joint-brief.md`
 
 Work is compared with current, world-class interfaces from well-resourced teams, found live for
 each job and combined with the owner's private taste profile (`taste-personal.md`, kept outside
-this public repository). The skill takes their principles, never their look, and names no team,
-style or number that would date. See `core/bar.md`.
+this public repository). A new look gets three directions that may borrow type style, density,
+colour mood and layout ideas from named references, never their logos, art, photos or words. The
+skill names no team, style or number that would date. See `core/bar.md`.
 
 ## Email
 

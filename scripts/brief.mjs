@@ -94,7 +94,7 @@ const JOINT_FIELDS = [
  * says what was checked.
  */
 const OPERATE_FIELDS = [
-  ['convention-source', 'The tool the person already uses for this job, whose layout, keys and selection model carry over, and each departure with what it gains and who relearns what. Or "none: <what was checked>". Asked in THIS interview, never copied from an earlier brief, and ending with who said it and when, e.g. "(Michael, 9 Nov 2026)". Cannot be assumed.'],
+  ['convention-source', 'The tool the person already uses for this job, whose layout, keys and selection model carry over, and each departure with what it gains and who relearns what. Or "none: <what was checked>". Asked when the direction is new; inside an approved direction, carried forward with its original attribution. Ends with who said it and when, e.g. "(Michael, 9 Nov 2026)". Cannot be assumed.'],
   ['behaviour-model',   'As approved at the behaviour gate: each core action, its four states (idle, working, done, failed), its undo and its key, ending with who approved it and when, e.g. "(Michael, 9 Nov 2026)". See core/behaviour.md.'],
 ];
 const UNASSUMABLE = new Set(['convention-source']);
@@ -271,7 +271,7 @@ if (cmd === 'check') {
   console.log(`  answered: ${answered.length}/${set.length}  (${setName} fields)`);
   if (recorded.length) {
     console.log('');
-    console.log(`  ASSUMPTIONS ON RECORD (${recorded.length}), lead the report with these:`);
+    console.log(`  ASSUMPTIONS ON RECORD (${recorded.length}), report the ones that matter:`);
     for (const { key, reason } of recorded) console.log(`    · ${key}: ${reason}`);
   }
   if (stale.length) {

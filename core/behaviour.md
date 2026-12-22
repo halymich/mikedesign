@@ -45,7 +45,9 @@ learn a term to answer a question.
 
 Every `operate` brief records `convention-source`: the tool the person already uses for this job
 and whose model they have in their hands, or "none" with what was checked. `brief.mjs` will not
-accept an assumption for it on a product screen; it has to be asked (**Always wins**).
+accept an assumption for it on a product screen; it has to be the owner's answer (**Always wins**).
+Ask it when the direction is new, and carry it forward inside an approved one (see
+[inquiry.md](inquiry.md)).
 
 When there is an incumbent, the interview asks which parts of its model carry over: layout,
 selection, keys, what a click and a drag mean, where things live. Then every departure is written
@@ -65,7 +67,7 @@ decision in the brief with the reason. That record is what stops the next surfac
 
 Hard rules have no opposite and are marked **Always wins**: WCAG 2.2 AA, the measured budgets
 and the `hard` rules in `data/rules.json` (the eyebrow ban among them), the behaviour gate below,
-and `convention-source` asked rather than assumed. The list, and the one way an owner can set a
+and `convention-source` never assumed. The list, and the one way an owner can set a
 rule aside, is in "How to read the principles" in [../SKILL.md](../SKILL.md).
 
 ## The core fifteen

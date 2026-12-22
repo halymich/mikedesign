@@ -25,11 +25,9 @@ off a set of software marketing sites that do this well, so they describe what t
 not what a trend piece says they are. Treat them as calibration, not as a template: copying the
 numbers gets you a competent page, and the point is to know which axis you are choosing to move.
 
-Reference set, deliberately spanning dark technical, warm editorial and bright conversion:
-[wisprflow.ai](https://wisprflow.ai), [writer.com](https://writer.com),
-[crewai.com](https://crewai.com), [coderabbit.ai](https://www.coderabbit.ai),
-[lindy.ai](https://www.lindy.ai), [databricks.com](https://www.databricks.com),
-[aiven.io](https://aiven.io).
+The sites measured were software marketing sites spanning dark technical, warm editorial and
+bright conversion. They are calibration only: the references for a job are found live
+([../core/bar.md](../core/bar.md)).
 
 To extend this, measure rather than describe. Load the site, run `$S/collect.js`, and read the
 computed values. An impression of a page is worth much less than its actual type scale, and the
@@ -93,6 +91,9 @@ metaphor.
 
 ## The page sequence
 
+This is a list of the questions a visitor has, not a template. Include what this product can
+answer, in the order its visitor asks, and give it the shape its content needs.
+
 Read across these sites the order is remarkably consistent. It is a sales conversation, and it
 answers objections in the order they occur:
 
@@ -110,7 +111,7 @@ answers objections in the order they occur:
 9. **Final CTA**, restating the same primary action.
 10. **Footer**, with compliance badges and the full navigation.
 
-You do not need all ten. You do need the order: earn attention, borrow credibility, explain,
+You do not need all ten. The usual order of the questions: earn attention, borrow credibility, explain,
 prove, remove risk, ask.
 
 ## Call to action
@@ -167,6 +168,12 @@ Two patterns, both fine, and the choice says something:
 The primary CTA lives in the nav in every case, and it is the same label as the hero button.
 
 ---
+
+## Search and AI assistants
+
+For a public web page, load the SEO/GEO skill when one is installed. Until then, check the basics
+(its own title and description, one main heading with the others in order, a share image that
+loads, text readable without scripts) and report that search visibility was not reviewed further.
 
 ## Verification
 

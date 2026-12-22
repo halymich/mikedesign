@@ -19,13 +19,12 @@ Each principle in this file is a pair, read the way "How to read the principles"
 ## Show the words in place
 
 Structure and words are shown together, never one then the other. A mockup with lorem ipsum or
-a copy deck with no layout asks the owner to imagine the half you left out. The first gate shows
-the sequence with each string's job in outline; the last shows the real surface with its real
-words.
+a copy deck with no layout asks the owner to imagine the half you left out. Every showing uses
+real draft words in place. The owner judges wording from one list of new or changed lines, in the
+message that asks to release.
 
-**Opposite:** show it early, while it is cheap to change. **Where each wins:** early gates show
-structure and each string's job in outline, because finished words on an unagreed structure waste
-both. The last gate shows real words in place, never placeholder text.
+**Opposite:** show it early, while it is cheap to change. **Where each wins:** early showings may
+be rough in polish, never in the words that carry the claim or the action.
 
 ## The ladder
 
@@ -55,39 +54,34 @@ did not work, so "here are some images" never quietly becomes the default.
 wins, even when a lower one is quicker. A lower rung wins only when the higher one would show
 something untrue, like a browser reflowing a store panel that must be exact.
 
-## The gate
+## The hand-off
 
-Showing without stopping is just a louder report. A gate is: show, then stop.
+When you show work, give, in this order:
 
-1. **Show it.** Link first, before any explanation.
-2. **Say what to look at.** Name the two or three decisions you actually want judged, and say which
-   one you are least sure about. "Everything look OK?" gets "yes" and teaches you nothing.
-3. **Ask, and wait.** Use the structured question feature, with options that mean something: approve as built, a
-   specific named change, and a real alternative direction. "Looks good / not quite" is not a
-   question, it is a formality.
-4. **Write the answer down.** Feedback goes into `.mikedesign/brief-<surface>.md`, so the next
-   command inherits the decision instead of relearning it. A correction you did not record is a
-   correction you will need again.
+1. A link you have opened yourself, with any login it needs.
+2. One line on what the owner is looking at.
+3. Before and after, where something existed, at the same viewport.
+4. The two or three decisions worth judging, each with your recommendation, and which one you are
+   least sure about. "Everything look OK?" gets "yes" and teaches you nothing.
+5. What is not finished or not real.
 
-## How many gates
+Before showing built work, put it beside the approved mockup at the same widths. Every difference
+is fixed or named. When you ask a question, use the structured question feature with options that
+mean something. Write the answer into `.mikedesign/brief-<surface>.md`: a correction you did not
+record is a correction you will need again.
 
-Gates attach to design decisions, not to edits. The routing exemption in SKILL.md already covers
-mechanical changes where the user named the value; this extends it.
+## Where the design stops are
 
-- **New or changing direction: two gates.** One before building, on the direction itself, when it
-  is still cheap to change. One after, on the result.
-- **New direction on a product screen: three.** The behaviour gate comes first, on an unstyled
-  prototype of how it works (see [behaviour.md](behaviour.md)), then the two above. A look
-  approved on top of the wrong interaction model is the most expensive thing to undo, so the
-  model is settled while it is still grey.
-- **Inside an already-approved direction: one gate**, after.
-- **Mechanical change the user specified: no gate.** Make it and move on.
+- **New direction:** the directions are shown and chosen before building. On a product screen the
+  grey prototype comes first (see [behaviour.md](behaviour.md)). The finished result is shown once,
+  together with the release question.
+- **Inside an approved direction:** no design stop. The release question is where the owner sees
+  it. Fixes to something clearly broken follow the owner's release rules.
+- **Mechanical change the user specified:** make it and move on.
+- **Once a plan is approved,** run all of it.
 
-A skill that stops twice to trim a button label gets routed around, and a skill nobody uses
-enforces nothing. Proportionality is what keeps the gates worth respecting.
-
-**Opposite:** show, then stop. **Where each wins:** a gate wins wherever a design decision is still
-open. Momentum wins on edits inside a decision already made.
+**Opposite:** show, then stop. **Where each wins:** a stop wins where a design direction is still
+open. Momentum wins on everything inside a decision already made.
 **Always wins:** the behaviour gate on a new product direction.
 
 ## When there is nobody to ask
@@ -104,9 +98,8 @@ One field cannot be filled this way. On a product screen with no `convention-sou
 record, `brief.mjs` refuses an assumption, so stop before building and leave the question waiting
 for the owner, with the tools you found as the options.
 
-## This is not the shipping gate
+## Design answers are not release approval
 
-Projects have an approval gate immediately before merge, covering whether the work ships. This is
-a different gate, earlier, covering whether the design is right. Passing this one does not
-authorize a merge, and a merge approval was never a design review. Do not collapse them into one
-question. **Always wins.**
+Choosing a direction or approving a prototype never authorizes a release. The release question
+follows the owner's own rules, and the finished result is shown with it rather than in a separate
+stop before it. **Always wins.**

@@ -16,10 +16,8 @@ node $S/lint.mjs --source <path> --design .mikedesign/DESIGN.md --surface operat
 
 That is partial coverage by construction, and the linter will say so. Do not paper over it.
 
-**Simulator verification is opt-in per run.** A build plus launch plus navigate cycle takes
-minutes, and a check that slow becomes a check everyone skips. Default to source checks and
-existing screenshots. Run the full cycle when the change is visual enough to need it, or when the
-user asks.
+**Visible changes are checked in the Simulator or on a device before they are shown.** Source
+checks alone are enough only when nothing visible changed.
 
 When you do run it, drive the Simulator directly and read the screenshots. Do not ask the user to
 look on your behalf.

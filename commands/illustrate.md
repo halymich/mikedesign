@@ -47,7 +47,7 @@ subset in use, and how labels are typeset. That is what makes the next one match
 
 ## 3. Design the drawing with the user
 
-Do not disappear and return with a finished illustration. Agree the content first: what is in the
+Agree the content first only when the drawing could mean two different things. Settle: what is in the
 frame, what is labelled, what is deliberately left out, what the viewer's eye should hit first
 and second. For a flow, agree the steps and their order. For an animated piece, agree what moves,
 what triggers it, and what the resting state is.
@@ -108,5 +108,6 @@ Agreeing the content was not agreeing the drawing. An illustration is the one ou
 where a description and the artifact have almost no relationship: "a monoline diagram of the sync
 flow" is true of a good one and a bad one equally.
 
-Publish it where the user can open it at full size, in the page it belongs to if that page exists.
+Run the second review in [../core/review.md](../core/review.md) first. Publish it where the user
+can open it at full size, in the page it belongs to if that page exists.
 If it moves, they need to watch it move. [../core/showing.md](../core/showing.md) has the ladder.

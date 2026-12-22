@@ -33,11 +33,13 @@ Get it right, because it sets the word budgets and half of what "good" means her
 ## 3. Stay inside the agreed scope
 
 `DESIGN.md` lists the target's `components` and its `deferred` set. Build from the first. If the
-surface genuinely needs something in `deferred`, or something on neither list, **ask before
-building it**, then add it to `components` so the next surface inherits it.
+surface genuinely needs something in `deferred`, or something on neither list, decide, add it to
+`components` so the next surface inherits it, and say so. **Ask when it changes the direction or
+adds a dependency.**
 
 Quietly widening the system is how a scoped system becomes an unscoped one, one surface at a
-time. The scope was a decision the user made about what they are paying to maintain.
+time. The scope was a decision the user made about what they are paying to maintain, so every
+addition is reported.
 
 ## 4. Behaviour, on a product screen
 
@@ -59,15 +61,11 @@ Sections earn their place by carrying something the sequence needs. A section th
 because pages usually have one is the definition of the thing this skill prevents.
 
 Draw the string inventory in the same artifact as the sequence: every piece of text, the job it
-does, and the result of the deletion test. The owner approves the structure and what is said in
-it as one thing.
+does, and the result of the deletion test.
 
-**Gate on the sequence before you build it**, when the direction for this surface is new. The
-section list is the cheapest artifact to change and the most expensive to change late: reordering
-a list costs a sentence, reordering a built page costs the page. Show the sequence, say which
-section you are least sure earns its place, and ask. See [../core/showing.md](../core/showing.md)
-for how many gates this surface warrants; a page inside an already-approved direction needs only
-the one at the end.
+**On a new direction, or an important new page or screen such as a homepage or paywall,** build
+three directions on this sequence and let the owner choose before building, per
+[../core/bar.md](../core/bar.md). A page inside an already-approved direction has no design stop.
 
 ## 6. Build
 
@@ -90,14 +88,10 @@ principle by principle, listing the gaps and the reason each one stays. Fix ever
 round shows, confirm with at most one more round, then stop. Open-ended self-review costs the
 user money and finds less than one careful look.
 
-## 8. Show it, and stop
+## 8. Review it, then show it
 
-Verification proved the surface broke no rule. It cannot tell you the surface is any good, and
-you are not the one who gets to decide that.
-
-Hand over something the user can open and click: the real project running if it has a dev server,
-otherwise a published artifact. Desktop and mobile both. Name the two or three decisions you want
-judged and say which one you are least sure about, then ask and wait.
-[../core/showing.md](../core/showing.md) has the ladder and the gate.
-
-Report assumptions first, then what shipped, then what needs deciding.
+Verification proved the surface broke no rule. It cannot tell you the surface is any good. Run the
+second review in [../core/review.md](../core/review.md), fix what it finds, then hand over
+something the user can open and click, per [../core/showing.md](../core/showing.md): the real
+project running if it has a dev server, otherwise a published artifact, desktop and mobile both.
+Report as `SKILL.md` says.

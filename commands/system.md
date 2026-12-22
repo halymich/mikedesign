@@ -102,9 +102,8 @@ The three concepts then share that approved model and differ only in how it look
 that each invent their own interaction model ask the owner to judge two things at once, and the
 look wins the vote while the model goes unexamined.
 
-Load [../core/bar.md](../core/bar.md) first and build the concepts from the principles taken from
-the references, never from remembered looks or from the owner's earlier work. Each concept still
-differs from the references and from the other two; what they share with the bar is discipline.
+Load [../core/bar.md](../core/bar.md) first and follow "Three directions for a new look" there.
+Build from live references, never from remembered looks or from the owner's earlier work.
 
 Not descriptions. Three real, working, viewable sections the user can look at side by side.
 People react accurately to pixels and inaccurately to adjectives, and this step exists to stop
@@ -128,13 +127,13 @@ should replace it before showing anything.
 Render into a scratch directory, never into the project tree, so an interrupted run leaves
 nothing behind. Use real copy from the brief, at desktop and mobile.
 
-**Show all three on one page, not as three separate links.** Comparison is the entire point of
-this step, and a user clicking between three tabs is comparing each concept against their memory
-of the last one rather than against the thing itself. Publish one artifact holding all three,
-stacked, each labelled with its three axes. Follow [../core/showing.md](../core/showing.md).
+**One starting page, three full-size pages.** The starting page shows the references and links to
+each concept, each labelled with its three axes and what it took from which reference. Every
+concept opens full size with a way to switch to the others, so they are compared as real pages
+rather than as strips in one long scroll. Run [../core/review.md](../core/review.md), then follow
+[../core/showing.md](../core/showing.md).
 
-Then gate: which one, and equally what to steal from the losers. The second half of that question
-is the one that gets skipped, and it is where most of the final direction actually comes from.
+Then ask which one, and equally what to take from the others, and combine them.
 
 ## 6. Write DESIGN.md
 
