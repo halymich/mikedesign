@@ -42,7 +42,8 @@ believe to install this".
 - Objections are content. If the obvious hesitation is privacy, price or effort, answer it in a
   panel rather than hoping nobody thinks of it.
 
-Write the caption list and get agreement on it before designing anything.
+Draft the caption list yourself. The owner sees the captions in the rendered layouts, and every new
+or changed line goes in the list that comes with the release question.
 
 ## 3. Plan the capture
 
@@ -158,10 +159,11 @@ Three traps, all of which have already been hit:
 Do not render 96 images in a direction the user has not seen. Build three genuinely different
 layouts, render each with real copy and a real screen, and have them pick.
 
-Send the three as rendered images rather than a live page. Store panels are fixed-size assets and
+Run the second review in [../core/review.md](../core/review.md) first. Send the three as rendered
+images rather than a live page. Store panels are fixed-size assets and
 a browser that reflows them is showing something the store will never display, so this is the one
 place in the skill where the image is the honest medium and a URL is not.
-[../core/showing.md](../core/showing.md) covers why, and how to gate on it.
+[../core/showing.md](../core/showing.md) covers why, and how to hand it over.
 
 The three families worth offering, unless the brief points elsewhere:
 

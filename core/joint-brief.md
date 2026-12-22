@@ -23,29 +23,32 @@ without dragging the other into the interview.
 
 ## One interview, run by grilling
 
-The owner is interviewed once, by the `grilling` skill, until they say they are aligned. Do not
-run a design interview and then a copy interview.
+When a request needs an interview at all (principle 1 in [../SKILL.md](../SKILL.md): a new screen
+or design direction, a long-term build choice, money or pricing, or a request that could mean two
+different things), the owner is interviewed once, by the `grilling` skill. Do not run a design
+interview and then a copy interview. Ask what the product should do and for whom; decide visual
+details yourself.
 
 - Load the `grilling` skill and run it. It owns the mechanics: design-tree rounds, the whole
   frontier asked each round, a recommended option first, the cost on every option, and the
-  stopping rule.
+  stopping rule. The tree holds only the calls that are the owner's: visual details and wording
+  are not branches in it.
 - You supply the questions. Take the design questions from [inquiry.md](inquiry.md) (factual
   before visual, assets, the enemy) and the writing questions from mikecopy's
   `modes/product.md` (who is talking, what the reader already knows, the claim in one sentence,
   what must never be said). Ask each question once, in whichever round it belongs. If an answer
   already exists in `.mikedesign/DESIGN.md`, a prior brief or the owner's taste profile, use it
-  and do not ask, with one exception: on a product screen, `convention-source` is asked in this
-  interview every time, even when an earlier brief names a model. An earlier answer is exactly
-  how an un-asked model survives (see [inquiry.md](inquiry.md)).
+  and do not ask. On a product screen, `convention-source` is asked when the direction is new and
+  otherwise carried forward (see [inquiry.md](inquiry.md)).
 - If the `grilling` skill is not installed, run the same rounds yourself with your tool's
   structured question feature, and say so in the report.
 - The record is `brief.mjs`, as before: `node $S/brief.mjs init <root> <surface> --type <type>
   --fields joint`. It holds the design fields and the writing fields in one file. Unanswered
   fields become recorded assumptions. Do not hand-maintain that list.
 
-**Opposite:** reuse what is already known. **Where each wins:** the interview runs until the
-owner says they are aligned, and asks each question once. An earlier answer wins over asking
-again, except for `convention-source` on a product screen, which is asked fresh (**Always wins**).
+**Opposite:** reuse what is already known. **Where each wins:** an earlier answer wins over asking
+again. `convention-source` is asked again when the direction is new or the screen does a different
+job, and is never assumed (**Always wins**).
 
 ## Questions only a joint brief asks
 
@@ -53,8 +56,9 @@ These are the ones that stop the two halves drifting. Ask them in the round afte
 the visitor and the job are settled.
 
 - **The string inventory.** Every piece of text the surface needs, one line each, with the job it
-  does ("tells them the price dropped", "names the one action"). Nothing is drafted yet. The
-  owner sees the list and can strike lines.
+  does ("tells them the price dropped", "names the one action"). Draft your best words without
+  asking the owner about wording. In the message that asks to release, list every new or changed
+  line in one list. On a new direction, the claim the page makes is still part of the interview.
 - **The deletion test.** For each string: if it were gone, what would the person lose? If the
   answer is nothing, or only something the layout or the next string already says, it comes out
   before any draft. See "Every string earns its place" in mikecopy's `SKILL.md`.
@@ -83,15 +87,15 @@ next step, the error and its fix. A label is never cut so far that it stops nami
    state and error strings appear in it in outline, because a failure state without its words
    cannot be judged.
 3. **Structure and strings together.** Draw the sequence and the string inventory as one
-   artifact. This is the direction gate in [showing.md](showing.md): the owner sees what appears, in
-   what order, and what each piece of text says in outline.
+   artifact. On a new direction, the three design directions are built on it, with real draft
+   words (see [bar.md](bar.md)).
 4. **Words.** Hand the surviving inventory to mikecopy to write, in the voice at `brand.voice`.
    mikecopy returns the words with a count before and after, and any string it deleted with the
    reason.
 5. **Build, verify, compare to the bar, show.** One surface, words in place, desktop and phone.
 
-The words are written after the structure is agreed and before it is built. They are never
-retrofitted into finished markup, and the structure is never finalized without having seen them.
+The words are drafted with the structure and before it is built. They are never retrofitted into
+finished markup, and the structure is never finalized without having seen them.
 
 **Opposite:** behaviour before looks. **Where each wins:** on a new product screen, the behaviour
 gate comes before structure and words, and its strings appear only in outline. On every other

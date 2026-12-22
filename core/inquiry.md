@@ -5,9 +5,9 @@ described. Every generic interface starts with a question nobody asked.
 
 ## The rule
 
-Never guess a design decision. Two outcomes are acceptable for any required field: the user
-answered it, or it is recorded as an assumption with a reason. There is no third acceptable
-outcome, and "it seemed obvious" is the guess this exists to catch.
+Interview for the big calls (principle 1 in [../SKILL.md](../SKILL.md)) and decide the visual
+details yourself. Every required field ends one of two ways: the user answered it, or it is
+recorded as an assumption with a reason. "It seemed obvious" is not a reason.
 
 **Opposite:** never ask what you can find out, and the owner's time is the scarcest thing in the
 room. **Where each wins:** ask when two answers would build different things and the answer is not
@@ -63,8 +63,8 @@ recommendation would only lead the witness (below).
 question whose answer is sitting in the stylesheet wastes the user's attention and spends
 credibility you will need for the questions that matter.
 
-**On a product screen, ask which tool they already use for this job.** Every time, with no
-default answer. Then ask which parts of its model their hands already know: the layout, what a
+**On a product screen, ask which tool they already use for this job** when the direction is new: a
+new product, or a new kind of screen. No default answer. Then ask which parts of its model their hands already know: the layout, what a
 click and a drag do, how selection works, the keys. This is `convention-source` in the brief,
 and it is the one field `brief.mjs` will not let you assume (**Always wins**), because an
 interaction model nobody asked about is the most expensive thing this skill can get wrong: it
@@ -73,8 +73,9 @@ real answer when it says what was checked. See [behaviour.md](behaviour.md).
 
 Four rules for this question, because it is the one most easily skipped:
 
-- **Ask it fresh.** It overrides "never ask what you can find out" and "reuse earlier answers".
-  An earlier brief or plan may name a model; offer it as one of the options, never as the answer.
+- **Ask it for each new direction.** Inside an approved direction, carry the recorded answer
+  forward with its original name and date. When the screen does a different job from the one the
+  answer was given for, ask again, offering the earlier answer as one of the options.
 - **No recommended option.** Elsewhere the recommendation goes first. Here the owner's hands are
   the evidence, so the options are the tools you found, plus "something else" and "nothing".
 - **Ask which parts carry over in the same round.** Layout, selection, keys, what a click and a
@@ -115,10 +116,10 @@ inherits it instead of relearning it.
 ## When the user says "just do it"
 
 That is a real answer and you should take it. Run `brief.mjs check`, fill every stub with a
-reason that names what you inferred it from, build, then lead the report with the assumption
-list so they can correct the ones that matter. Speed is theirs to choose. Invisible guessing is
+reason that names what you inferred it from, build, then report the assumptions that matter so
+they can correct them. Speed is theirs to choose. Invisible guessing is
 not.
 
-**Opposite:** ruthless inquiry. **Where each wins:** "just do it" wins for everything except
-`convention-source` on a product screen, which still gets its one question, because it is the
-guess most expensive to undo.
+**Opposite:** ask about the big calls. **Where each wins:** "just do it" wins for everything except
+`convention-source` on a new product direction, which still gets its one question, because it is
+the guess most expensive to undo.
